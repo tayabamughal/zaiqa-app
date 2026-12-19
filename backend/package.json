@@ -1,0 +1,7 @@
+{
+  "name": "ai-order-api",
+  "version": "1.0.0",
+  "dependencies": {
+    "jose": "^5.9.6"
+  }
+}
