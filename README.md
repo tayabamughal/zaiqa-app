@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/0177480b-e919-4c44-91f8-e2f0678b3f40
+
 # Zaiqa - AI Restaurant Ordering App
 
 Zaiqa is a Flutter app where customers order food by chatting (or speaking) with an AI waiter. The restaurant gets the orders live in an admin panel.
